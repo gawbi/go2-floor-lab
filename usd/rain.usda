@@ -1,0 +1,12 @@
+#usda 1.0
+
+over "Tile"
+{
+    over "SoilMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        float physics:staticFriction = 0.31
+    }
+}
+

@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(tiny_soil CXX)
+add_library(soil soil.cpp)
+add_executable(test_soil test.cpp)
+target_link_libraries(test_soil soil)

@@ -1,0 +1,74 @@
+diff --git a/include/mujoco/mjtype.h b/include/mujoco/mjtype.h
+index 01f5799..7f402f9 100644
+--- a/include/mujoco/mjtype.h
++++ b/include/mujoco/mjtype.h
+@@ -519,7 +519,9 @@ typedef enum mjtFlexSelf {        // mode for flex selfcollide
+ typedef enum mjtFricMix {         // friction mixing rule for contact pairs
+   mjFRICMIX_MAX       = 0,        // maximum: max(f1, f2)
+   mjFRICMIX_GEOMETRIC,            // geometric mean: sqrt(f1 * f2)
+-  mjFRICMIX_MIN                   // minimum: min(f1, f2)
++  mjFRICMIX_MIN,                  // minimum: min(f1, f2)
++  mjFRICMIX_AVERAGE,              // arithmetic mean: (f1 + f2) / 2
++  mjFRICMIX_MULTIPLY              // product: f1 * f2
+ } mjtFricMix;
+ 
+ 
+diff --git a/src/engine/engine_core_constraint.c b/src/engine/engine_core_constraint.c
+index 2ec9b96..e8f3d6a 100644
+--- a/src/engine/engine_core_constraint.c
++++ b/src/engine/engine_core_constraint.c
+@@ -179,6 +179,12 @@ void mj_mixFriction(mjtNum fri[3], const mjtNum friction1[3], const mjtNum frict
+     case mjFRICMIX_MIN:
+       fri[i] = mju_min(friction1[i], friction2[i]);
+       break;
++    case mjFRICMIX_AVERAGE:
++      fri[i] = 0.5*(friction1[i] + friction2[i]);
++      break;
++    case mjFRICMIX_MULTIPLY:
++      fri[i] = friction1[i]*friction2[i];
++      break;
+     }
+   }
+ }
+diff --git a/src/engine/engine_io.c b/src/engine/engine_io.c
+index 69de2ca..23d7ce7 100644
+--- a/src/engine/engine_io.c
++++ b/src/engine/engine_io.c
+@@ -3900,7 +3900,7 @@ const char* mj_validateReferences(const mjModel* m) {
+     }
+   }
+ 
+-  if (m->opt.fricmix < mjFRICMIX_MAX || m->opt.fricmix > mjFRICMIX_MIN) {
++  if (m->opt.fricmix < mjFRICMIX_MAX || m->opt.fricmix > mjFRICMIX_MULTIPLY) {
+     return "Invalid model: opt.fricmix out of bounds.";
+   }
+   if (m->opt.solmix < mjSOLMIX_AVERAGE || m->opt.solmix > mjSOLMIX_SERIES) {
+diff --git a/src/xml/generated/mjcf_map.h b/src/xml/generated/mjcf_map.h
+index b5dfdbc..593fa6b 100644
+--- a/src/xml/generated/mjcf_map.h
++++ b/src/xml/generated/mjcf_map.h
+@@ -501,8 +501,10 @@ inline constexpr mjMap fricmix_map[] = {
+   {"max",        mjFRICMIX_MAX},
+   {"geometric",  mjFRICMIX_GEOMETRIC},
+   {"min",        mjFRICMIX_MIN},
++  {"average",    mjFRICMIX_AVERAGE},
++  {"multiply",   mjFRICMIX_MULTIPLY},
+ };
+-inline constexpr int fricmix_sz = 3;
++inline constexpr int fricmix_sz = 5;
+ 
+ // enum elastic2d
+ inline constexpr mjMap elastic2d_map[] = {
+diff --git a/src/xml/mjcf.schema b/src/xml/mjcf.schema
+index 75dfc9f..84aa113 100644
+--- a/src/xml/mjcf.schema
++++ b/src/xml/mjcf.schema
+@@ -474,6 +474,8 @@ enum fricmix : mjtFricMix {
+   max       = mjFRICMIX_MAX
+   geometric = mjFRICMIX_GEOMETRIC
+   min       = mjFRICMIX_MIN
++  average   = mjFRICMIX_AVERAGE
++  multiply  = mjFRICMIX_MULTIPLY
+ }
+ 
+ enum elastic2d {

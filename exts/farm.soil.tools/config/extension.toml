@@ -1,0 +1,15 @@
+[package]
+version = "0.2.0"
+title = "흙 도구"
+description = "버튼으로 바닥을 바꿔요"
+category = "Simulation"
+readme = "docs/README.md"
+changelog = "docs/CHANGELOG.md"
+
+[dependencies]
+"omni.ui" = {}
+"omni.usd" = {}
+"omni.kit.commands" = {}
+
+[[python.module]]
+name = "farm.soil.tools"

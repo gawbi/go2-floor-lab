@@ -1,0 +1,605 @@
+#usda 1.0
+
+def "Farm"
+{
+    def Xform "Zone0" (
+        prepend payload = @./zone0.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone1" (
+        prepend payload = @./zone1.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone2" (
+        prepend payload = @./zone2.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone3" (
+        prepend payload = @./zone3.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone4" (
+        prepend payload = @./zone4.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone5" (
+        prepend payload = @./zone5.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone6" (
+        prepend payload = @./zone6.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone7" (
+        prepend payload = @./zone7.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone8" (
+        prepend payload = @./zone8.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone9" (
+        prepend payload = @./zone9.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone10" (
+        prepend payload = @./zone10.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone11" (
+        prepend payload = @./zone11.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone12" (
+        prepend payload = @./zone12.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone13" (
+        prepend payload = @./zone13.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone14" (
+        prepend payload = @./zone14.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone15" (
+        prepend payload = @./zone15.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone16" (
+        prepend payload = @./zone16.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone17" (
+        prepend payload = @./zone17.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone18" (
+        prepend payload = @./zone18.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone19" (
+        prepend payload = @./zone19.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone20" (
+        prepend payload = @./zone20.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone21" (
+        prepend payload = @./zone21.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone22" (
+        prepend payload = @./zone22.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone23" (
+        prepend payload = @./zone23.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone24" (
+        prepend payload = @./zone24.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone25" (
+        prepend payload = @./zone25.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone26" (
+        prepend payload = @./zone26.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone27" (
+        prepend payload = @./zone27.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone28" (
+        prepend payload = @./zone28.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone29" (
+        prepend payload = @./zone29.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone30" (
+        prepend payload = @./zone30.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone31" (
+        prepend payload = @./zone31.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone32" (
+        prepend payload = @./zone32.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone33" (
+        prepend payload = @./zone33.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone34" (
+        prepend payload = @./zone34.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone35" (
+        prepend payload = @./zone35.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone36" (
+        prepend payload = @./zone36.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone37" (
+        prepend payload = @./zone37.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone38" (
+        prepend payload = @./zone38.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone39" (
+        prepend payload = @./zone39.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone40" (
+        prepend payload = @./zone40.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone41" (
+        prepend payload = @./zone41.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone42" (
+        prepend payload = @./zone42.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone43" (
+        prepend payload = @./zone43.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone44" (
+        prepend payload = @./zone44.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone45" (
+        prepend payload = @./zone45.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone46" (
+        prepend payload = @./zone46.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone47" (
+        prepend payload = @./zone47.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone48" (
+        prepend payload = @./zone48.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone49" (
+        prepend payload = @./zone49.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone50" (
+        prepend payload = @./zone50.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone51" (
+        prepend payload = @./zone51.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone52" (
+        prepend payload = @./zone52.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone53" (
+        prepend payload = @./zone53.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone54" (
+        prepend payload = @./zone54.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone55" (
+        prepend payload = @./zone55.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone56" (
+        prepend payload = @./zone56.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone57" (
+        prepend payload = @./zone57.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone58" (
+        prepend payload = @./zone58.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone59" (
+        prepend payload = @./zone59.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone60" (
+        prepend payload = @./zone60.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone61" (
+        prepend payload = @./zone61.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone62" (
+        prepend payload = @./zone62.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone63" (
+        prepend payload = @./zone63.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone64" (
+        prepend payload = @./zone64.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone65" (
+        prepend payload = @./zone65.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone66" (
+        prepend payload = @./zone66.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone67" (
+        prepend payload = @./zone67.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone68" (
+        prepend payload = @./zone68.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone69" (
+        prepend payload = @./zone69.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone70" (
+        prepend payload = @./zone70.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone71" (
+        prepend payload = @./zone71.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone72" (
+        prepend payload = @./zone72.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone73" (
+        prepend payload = @./zone73.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone74" (
+        prepend payload = @./zone74.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone75" (
+        prepend payload = @./zone75.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone76" (
+        prepend payload = @./zone76.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone77" (
+        prepend payload = @./zone77.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone78" (
+        prepend payload = @./zone78.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone79" (
+        prepend payload = @./zone79.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone80" (
+        prepend payload = @./zone80.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone81" (
+        prepend payload = @./zone81.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone82" (
+        prepend payload = @./zone82.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone83" (
+        prepend payload = @./zone83.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone84" (
+        prepend payload = @./zone84.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone85" (
+        prepend payload = @./zone85.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone86" (
+        prepend payload = @./zone86.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone87" (
+        prepend payload = @./zone87.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone88" (
+        prepend payload = @./zone88.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone89" (
+        prepend payload = @./zone89.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone90" (
+        prepend payload = @./zone90.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone91" (
+        prepend payload = @./zone91.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone92" (
+        prepend payload = @./zone92.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone93" (
+        prepend payload = @./zone93.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone94" (
+        prepend payload = @./zone94.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone95" (
+        prepend payload = @./zone95.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone96" (
+        prepend payload = @./zone96.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone97" (
+        prepend payload = @./zone97.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone98" (
+        prepend payload = @./zone98.usdc@
+    )
+    {
+    }
+
+    def Xform "Zone99" (
+        prepend payload = @./zone99.usdc@
+    )
+    {
+    }
+}
+

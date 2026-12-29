@@ -1,0 +1,59 @@
+#usda 1.0
+(
+    defaultPrim = "Tile"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Tile" (
+    variants = {
+        string water = "mud"
+    }
+    prepend variantSets = "water"
+)
+{
+    def Cube "Soil" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        rel material:binding:physics = </Tile/SoilMaterial>
+        double size = 1
+    }
+
+    def Material "SoilMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI"]
+    )
+    {
+        float physics:dynamicFriction = 0.45
+    }
+    variantSet "water" = {
+        "dry" {
+            over "SoilMaterial" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:staticFriction = 0.55
+            }
+
+        }
+        "mud" {
+            over "SoilMaterial" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:staticFriction = 0.18
+            }
+
+        }
+        "wet" {
+            over "SoilMaterial" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:staticFriction = 0.31
+            }
+
+        }
+    }
+}
+

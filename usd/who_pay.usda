@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "Soil"
+)
+
+def Material "Soil" (
+    prepend apiSchemas = ["PhysicsMaterialAPI"]
+)
+{
+    float physics:staticFriction = 0.5
+}
+

@@ -1,0 +1,721 @@
+who,exam,seed,ok,fell,far
+newton,보통,0,False,False,0.112
+newton,보통,1,False,False,0.127
+newton,보통,2,False,False,0.12
+newton,보통,3,False,False,0.102
+newton,보통,4,False,False,0.143
+newton,보통,5,False,False,0.104
+newton,보통,6,False,False,0.121
+newton,보통,7,False,False,0.132
+newton,보통,8,False,False,0.118
+newton,보통,9,False,False,0.12
+newton,보통,10,False,False,0.093
+newton,보통,11,False,False,0.11
+newton,보통,12,False,False,0.137
+newton,보통,13,False,False,0.09
+newton,보통,14,False,False,0.1
+newton,보통,15,False,False,0.096
+newton,보통,16,False,False,0.108
+newton,보통,17,False,False,0.104
+newton,보통,18,False,False,0.127
+newton,보통,19,False,False,0.083
+newton,보통,20,False,False,0.145
+newton,보통,21,False,False,0.084
+newton,보통,22,False,False,0.087
+newton,보통,23,False,False,0.087
+newton,보통,24,False,False,0.13
+newton,보통,25,False,False,0.093
+newton,보통,26,False,False,0.095
+newton,보통,27,False,False,0.131
+newton,보통,28,False,False,0.135
+newton,보통,29,False,False,0.099
+newton,보통,30,False,False,0.133
+newton,보통,31,False,False,0.14
+newton,보통,32,False,False,0.11
+newton,보통,33,False,False,0.096
+newton,보통,34,False,False,0.095
+newton,보통,35,False,False,0.115
+newton,보통,36,False,False,0.135
+newton,보통,37,False,False,0.106
+newton,보통,38,False,False,0.096
+newton,보통,39,False,False,0.136
+newton,미끄럼,0,False,False,0.183
+newton,미끄럼,1,False,False,0.133
+newton,미끄럼,2,False,False,0.181
+newton,미끄럼,3,False,False,0.107
+newton,미끄럼,4,False,False,0.155
+newton,미끄럼,5,False,False,0.271
+newton,미끄럼,6,False,False,0.199
+newton,미끄럼,7,False,False,0.188
+newton,미끄럼,8,False,False,0.094
+newton,미끄럼,9,False,False,0.247
+newton,미끄럼,10,False,False,0.236
+newton,미끄럼,11,False,False,0.254
+newton,미끄럼,12,False,False,0.178
+newton,미끄럼,13,False,False,0.22
+newton,미끄럼,14,False,False,0.278
+newton,미끄럼,15,False,False,0.247
+newton,미끄럼,16,False,False,0.362
+newton,미끄럼,17,False,False,0.24
+newton,미끄럼,18,False,False,0.18
+newton,미끄럼,19,False,False,0.271
+newton,미끄럼,20,False,False,0.194
+newton,미끄럼,21,False,False,0.168
+newton,미끄럼,22,False,False,0.272
+newton,미끄럼,23,False,False,0.24
+newton,미끄럼,24,False,False,0.163
+newton,미끄럼,25,False,False,0.207
+newton,미끄럼,26,False,False,0.22
+newton,미끄럼,27,False,False,0.068
+newton,미끄럼,28,False,False,0.112
+newton,미끄럼,29,False,False,0.228
+newton,미끄럼,30,False,False,0.302
+newton,미끄럼,31,False,False,0.113
+newton,미끄럼,32,False,False,0.228
+newton,미끄럼,33,False,False,0.103
+newton,미끄럼,34,False,False,0.205
+newton,미끄럼,35,False,False,0.175
+newton,미끄럼,36,False,False,0.158
+newton,미끄럼,37,False,False,0.177
+newton,미끄럼,38,False,False,0.3
+newton,미끄럼,39,False,False,0.2
+newton,세게 밀기,0,False,False,0.115
+newton,세게 밀기,1,False,False,0.109
+newton,세게 밀기,2,False,False,0.114
+newton,세게 밀기,3,False,False,0.096
+newton,세게 밀기,4,False,False,0.138
+newton,세게 밀기,5,False,False,0.106
+newton,세게 밀기,6,False,False,0.12
+newton,세게 밀기,7,False,False,0.145
+newton,세게 밀기,8,False,False,0.107
+newton,세게 밀기,9,False,False,0.125
+newton,세게 밀기,10,False,False,0.097
+newton,세게 밀기,11,False,False,0.109
+newton,세게 밀기,12,False,False,0.142
+newton,세게 밀기,13,False,False,0.09
+newton,세게 밀기,14,False,False,0.082
+newton,세게 밀기,15,False,False,0.105
+newton,세게 밀기,16,False,False,0.123
+newton,세게 밀기,17,False,False,0.103
+newton,세게 밀기,18,False,False,0.133
+newton,세게 밀기,19,False,False,0.068
+newton,세게 밀기,20,False,False,0.156
+newton,세게 밀기,21,False,False,0.075
+newton,세게 밀기,22,False,False,0.089
+newton,세게 밀기,23,False,False,0.07
+newton,세게 밀기,24,False,False,0.131
+newton,세게 밀기,25,False,False,0.09
+newton,세게 밀기,26,False,False,0.088
+newton,세게 밀기,27,False,False,0.126
+newton,세게 밀기,28,False,False,0.124
+newton,세게 밀기,29,False,False,0.098
+newton,세게 밀기,30,False,False,0.13
+newton,세게 밀기,31,False,False,0.134
+newton,세게 밀기,32,False,False,0.106
+newton,세게 밀기,33,False,False,0.084
+newton,세게 밀기,34,False,False,0.087
+newton,세게 밀기,35,False,False,0.115
+newton,세게 밀기,36,False,False,0.134
+newton,세게 밀기,37,False,False,0.094
+newton,세게 밀기,38,False,False,0.104
+newton,세게 밀기,39,False,False,0.134
+newton,무거운 짐,0,False,False,0.085
+newton,무거운 짐,1,False,False,0.108
+newton,무거운 짐,2,False,False,0.104
+newton,무거운 짐,3,False,False,0.069
+newton,무거운 짐,4,False,False,0.118
+newton,무거운 짐,5,False,False,0.1
+newton,무거운 짐,6,False,False,0.113
+newton,무거운 짐,7,False,False,0.105
+newton,무거운 짐,8,False,False,0.089
+newton,무거운 짐,9,False,False,0.115
+newton,무거운 짐,10,False,False,0.089
+newton,무거운 짐,11,False,False,0.104
+newton,무거운 짐,12,False,False,0.101
+newton,무거운 짐,13,False,False,0.094
+newton,무거운 짐,14,False,False,0.101
+newton,무거운 짐,15,False,False,0.095
+newton,무거운 짐,16,False,False,0.101
+newton,무거운 짐,17,False,False,0.111
+newton,무거운 짐,18,False,False,0.103
+newton,무거운 짐,19,False,False,0.085
+newton,무거운 짐,20,False,False,0.115
+newton,무거운 짐,21,False,False,0.071
+newton,무거운 짐,22,False,False,0.086
+newton,무거운 짐,23,False,False,0.088
+newton,무거운 짐,24,False,False,0.11
+newton,무거운 짐,25,False,False,0.092
+newton,무거운 짐,26,False,False,0.086
+newton,무거운 짐,27,False,False,0.09
+newton,무거운 짐,28,False,False,0.085
+newton,무거운 짐,29,False,False,0.092
+newton,무거운 짐,30,False,False,0.125
+newton,무거운 짐,31,False,False,0.095
+newton,무거운 짐,32,False,False,0.107
+newton,무거운 짐,33,False,False,0.092
+newton,무거운 짐,34,False,False,0.095
+newton,무거운 짐,35,False,False,0.102
+newton,무거운 짐,36,False,False,0.105
+newton,무거운 짐,37,False,False,0.104
+newton,무거운 짐,38,False,False,0.098
+newton,무거운 짐,39,False,False,0.119
+newton,늦은 명령,0,False,True,0.02
+newton,늦은 명령,1,False,True,0.012
+newton,늦은 명령,2,False,True,-0.093
+newton,늦은 명령,3,False,True,-0.042
+newton,늦은 명령,4,False,True,-0.041
+newton,늦은 명령,5,False,True,-0.011
+newton,늦은 명령,6,False,True,-0.042
+newton,늦은 명령,7,False,True,-0.026
+newton,늦은 명령,8,False,True,-0.103
+newton,늦은 명령,9,False,True,-0.028
+newton,늦은 명령,10,False,True,0.17
+newton,늦은 명령,11,False,True,0.009
+newton,늦은 명령,12,False,True,-0.07
+newton,늦은 명령,13,False,True,-0.057
+newton,늦은 명령,14,False,True,-0.003
+newton,늦은 명령,15,False,True,-0.045
+newton,늦은 명령,16,False,True,0.02
+newton,늦은 명령,17,False,True,-0.139
+newton,늦은 명령,18,False,True,-0.042
+newton,늦은 명령,19,False,False,-0.244
+newton,늦은 명령,20,False,True,0.018
+newton,늦은 명령,21,False,True,-0.095
+newton,늦은 명령,22,False,True,-0.105
+newton,늦은 명령,23,False,True,-0.069
+newton,늦은 명령,24,False,True,-0.061
+newton,늦은 명령,25,False,True,0.074
+newton,늦은 명령,26,False,True,-0.04
+newton,늦은 명령,27,False,True,-0.173
+newton,늦은 명령,28,False,True,-0.181
+newton,늦은 명령,29,False,True,-0.012
+newton,늦은 명령,30,False,False,-0.17
+newton,늦은 명령,31,False,True,-0.022
+newton,늦은 명령,32,False,True,-0.033
+newton,늦은 명령,33,False,True,-0.063
+newton,늦은 명령,34,False,True,-0.074
+newton,늦은 명령,35,False,True,-0.006
+newton,늦은 명령,36,False,True,-0.122
+newton,늦은 명령,37,False,True,-0.046
+newton,늦은 명령,38,False,True,0.008
+newton,늦은 명령,39,False,True,-0.082
+newton,빠르게,0,False,False,0.138
+newton,빠르게,1,False,False,0.089
+newton,빠르게,2,False,False,0.095
+newton,빠르게,3,False,False,0.128
+newton,빠르게,4,False,False,0.082
+newton,빠르게,5,False,False,0.147
+newton,빠르게,6,False,False,0.081
+newton,빠르게,7,False,False,0.089
+newton,빠르게,8,False,False,0.084
+newton,빠르게,9,False,False,0.129
+newton,빠르게,10,False,False,0.134
+newton,빠르게,11,False,False,0.118
+newton,빠르게,12,False,False,0.123
+newton,빠르게,13,False,False,0.131
+newton,빠르게,14,False,False,0.089
+newton,빠르게,15,False,False,0.135
+newton,빠르게,16,False,False,0.126
+newton,빠르게,17,False,False,0.095
+newton,빠르게,18,False,False,0.11
+newton,빠르게,19,False,False,0.144
+newton,빠르게,20,False,False,0.113
+newton,빠르게,21,False,False,0.13
+newton,빠르게,22,False,False,0.128
+newton,빠르게,23,False,False,0.137
+newton,빠르게,24,False,False,0.109
+newton,빠르게,25,False,False,0.141
+newton,빠르게,26,False,False,0.152
+newton,빠르게,27,False,False,0.103
+newton,빠르게,28,False,False,0.118
+newton,빠르게,29,False,False,0.109
+newton,빠르게,30,False,False,0.106
+newton,빠르게,31,False,False,0.138
+newton,빠르게,32,False,False,0.081
+newton,빠르게,33,False,False,0.095
+newton,빠르게,34,False,False,0.083
+newton,빠르게,35,False,False,0.096
+newton,빠르게,36,False,False,0.104
+newton,빠르게,37,False,False,0.072
+newton,빠르게,38,False,False,0.111
+newton,빠르게,39,False,False,0.116
+robot_lab,보통,0,True,False,0.803
+robot_lab,보통,1,True,False,0.819
+robot_lab,보통,2,True,False,0.81
+robot_lab,보통,3,True,False,0.811
+robot_lab,보통,4,True,False,0.818
+robot_lab,보통,5,True,False,0.794
+robot_lab,보통,6,True,False,0.811
+robot_lab,보통,7,True,False,0.876
+robot_lab,보통,8,True,False,0.849
+robot_lab,보통,9,True,False,0.841
+robot_lab,보통,10,True,False,0.834
+robot_lab,보통,11,True,False,0.809
+robot_lab,보통,12,True,False,0.814
+robot_lab,보통,13,True,False,0.801
+robot_lab,보통,14,True,False,0.827
+robot_lab,보통,15,True,False,0.842
+robot_lab,보통,16,True,False,0.889
+robot_lab,보통,17,True,False,0.809
+robot_lab,보통,18,True,False,0.82
+robot_lab,보통,19,True,False,0.84
+robot_lab,보통,20,True,False,0.846
+robot_lab,보통,21,True,False,0.778
+robot_lab,보통,22,True,False,0.834
+robot_lab,보통,23,True,False,0.785
+robot_lab,보통,24,True,False,0.849
+robot_lab,보통,25,True,False,0.773
+robot_lab,보통,26,True,False,0.835
+robot_lab,보통,27,True,False,0.809
+robot_lab,보통,28,True,False,0.759
+robot_lab,보통,29,True,False,0.799
+robot_lab,보통,30,True,False,0.827
+robot_lab,보통,31,True,False,0.777
+robot_lab,보통,32,True,False,0.803
+robot_lab,보통,33,True,False,0.817
+robot_lab,보통,34,True,False,0.811
+robot_lab,보통,35,True,False,0.848
+robot_lab,보통,36,True,False,0.786
+robot_lab,보통,37,True,False,0.788
+robot_lab,보통,38,True,False,0.825
+robot_lab,보통,39,True,False,0.837
+robot_lab,미끄럼,0,True,False,0.915
+robot_lab,미끄럼,1,True,False,0.861
+robot_lab,미끄럼,2,True,False,0.866
+robot_lab,미끄럼,3,True,False,0.883
+robot_lab,미끄럼,4,True,False,0.887
+robot_lab,미끄럼,5,True,False,0.94
+robot_lab,미끄럼,6,True,False,0.891
+robot_lab,미끄럼,7,True,False,0.956
+robot_lab,미끄럼,8,True,False,0.863
+robot_lab,미끄럼,9,True,False,0.968
+robot_lab,미끄럼,10,True,False,0.959
+robot_lab,미끄럼,11,True,False,0.912
+robot_lab,미끄럼,12,True,False,0.926
+robot_lab,미끄럼,13,True,False,0.905
+robot_lab,미끄럼,14,True,False,0.894
+robot_lab,미끄럼,15,True,False,0.928
+robot_lab,미끄럼,16,True,False,0.96
+robot_lab,미끄럼,17,True,False,0.883
+robot_lab,미끄럼,18,True,False,0.924
+robot_lab,미끄럼,19,True,False,0.911
+robot_lab,미끄럼,20,True,False,0.966
+robot_lab,미끄럼,21,True,False,0.837
+robot_lab,미끄럼,22,True,False,0.92
+robot_lab,미끄럼,23,True,False,0.887
+robot_lab,미끄럼,24,True,False,0.942
+robot_lab,미끄럼,25,True,False,0.904
+robot_lab,미끄럼,26,True,False,0.918
+robot_lab,미끄럼,27,True,False,0.904
+robot_lab,미끄럼,28,True,False,0.854
+robot_lab,미끄럼,29,True,False,0.857
+robot_lab,미끄럼,30,True,False,0.906
+robot_lab,미끄럼,31,True,False,0.895
+robot_lab,미끄럼,32,True,False,0.898
+robot_lab,미끄럼,33,True,False,0.85
+robot_lab,미끄럼,34,True,False,0.859
+robot_lab,미끄럼,35,True,False,0.914
+robot_lab,미끄럼,36,True,False,0.877
+robot_lab,미끄럼,37,True,False,0.85
+robot_lab,미끄럼,38,True,False,0.907
+robot_lab,미끄럼,39,True,False,0.909
+robot_lab,세게 밀기,0,True,False,0.832
+robot_lab,세게 밀기,1,True,False,0.778
+robot_lab,세게 밀기,2,True,False,0.831
+robot_lab,세게 밀기,3,True,False,0.812
+robot_lab,세게 밀기,4,True,False,0.784
+robot_lab,세게 밀기,5,True,False,0.819
+robot_lab,세게 밀기,6,True,False,0.771
+robot_lab,세게 밀기,7,True,False,0.874
+robot_lab,세게 밀기,8,True,False,0.797
+robot_lab,세게 밀기,9,True,False,0.873
+robot_lab,세게 밀기,10,True,False,0.855
+robot_lab,세게 밀기,11,True,False,0.832
+robot_lab,세게 밀기,12,True,False,0.818
+robot_lab,세게 밀기,13,True,False,0.8
+robot_lab,세게 밀기,14,True,False,0.791
+robot_lab,세게 밀기,15,True,False,0.845
+robot_lab,세게 밀기,16,True,False,0.928
+robot_lab,세게 밀기,17,True,False,0.769
+robot_lab,세게 밀기,18,True,False,0.828
+robot_lab,세게 밀기,19,True,False,0.82
+robot_lab,세게 밀기,20,True,False,0.865
+robot_lab,세게 밀기,21,True,False,0.754
+robot_lab,세게 밀기,22,True,False,0.839
+robot_lab,세게 밀기,23,True,False,0.785
+robot_lab,세게 밀기,24,True,False,0.837
+robot_lab,세게 밀기,25,True,False,0.797
+robot_lab,세게 밀기,26,True,False,0.84
+robot_lab,세게 밀기,27,True,False,0.781
+robot_lab,세게 밀기,28,True,False,0.764
+robot_lab,세게 밀기,29,True,False,0.781
+robot_lab,세게 밀기,30,True,False,0.839
+robot_lab,세게 밀기,31,True,False,0.794
+robot_lab,세게 밀기,32,True,False,0.799
+robot_lab,세게 밀기,33,True,False,0.785
+robot_lab,세게 밀기,34,True,False,0.833
+robot_lab,세게 밀기,35,True,False,0.838
+robot_lab,세게 밀기,36,True,False,0.828
+robot_lab,세게 밀기,37,True,False,0.78
+robot_lab,세게 밀기,38,True,False,0.825
+robot_lab,세게 밀기,39,True,False,0.814
+robot_lab,무거운 짐,0,True,False,0.808
+robot_lab,무거운 짐,1,True,False,0.834
+robot_lab,무거운 짐,2,True,False,0.807
+robot_lab,무거운 짐,3,True,False,0.797
+robot_lab,무거운 짐,4,True,False,0.827
+robot_lab,무거운 짐,5,True,False,0.819
+robot_lab,무거운 짐,6,True,False,0.822
+robot_lab,무거운 짐,7,True,False,0.854
+robot_lab,무거운 짐,8,True,False,0.824
+robot_lab,무거운 짐,9,True,False,0.844
+robot_lab,무거운 짐,10,True,False,0.824
+robot_lab,무거운 짐,11,True,False,0.816
+robot_lab,무거운 짐,12,True,False,0.831
+robot_lab,무거운 짐,13,True,False,0.778
+robot_lab,무거운 짐,14,True,False,0.826
+robot_lab,무거운 짐,15,True,False,0.829
+robot_lab,무거운 짐,16,True,False,0.873
+robot_lab,무거운 짐,17,True,False,0.784
+robot_lab,무거운 짐,18,True,False,0.819
+robot_lab,무거운 짐,19,True,False,0.833
+robot_lab,무거운 짐,20,True,False,0.846
+robot_lab,무거운 짐,21,True,False,0.766
+robot_lab,무거운 짐,22,True,False,0.828
+robot_lab,무거운 짐,23,True,False,0.812
+robot_lab,무거운 짐,24,True,False,0.846
+robot_lab,무거운 짐,25,True,False,0.777
+robot_lab,무거운 짐,26,True,False,0.856
+robot_lab,무거운 짐,27,True,False,0.812
+robot_lab,무거운 짐,28,True,False,0.787
+robot_lab,무거운 짐,29,True,False,0.789
+robot_lab,무거운 짐,30,True,False,0.827
+robot_lab,무거운 짐,31,True,False,0.822
+robot_lab,무거운 짐,32,True,False,0.824
+robot_lab,무거운 짐,33,True,False,0.775
+robot_lab,무거운 짐,34,True,False,0.794
+robot_lab,무거운 짐,35,True,False,0.821
+robot_lab,무거운 짐,36,True,False,0.793
+robot_lab,무거운 짐,37,True,False,0.818
+robot_lab,무거운 짐,38,True,False,0.808
+robot_lab,무거운 짐,39,True,False,0.81
+robot_lab,늦은 명령,0,False,True,0.185
+robot_lab,늦은 명령,1,False,True,0.029
+robot_lab,늦은 명령,2,False,True,1.291
+robot_lab,늦은 명령,3,False,True,0.133
+robot_lab,늦은 명령,4,False,True,0.161
+robot_lab,늦은 명령,5,False,True,0.147
+robot_lab,늦은 명령,6,False,True,0.067
+robot_lab,늦은 명령,7,False,True,0.192
+robot_lab,늦은 명령,8,False,True,0.071
+robot_lab,늦은 명령,9,False,True,0.807
+robot_lab,늦은 명령,10,False,True,0.165
+robot_lab,늦은 명령,11,False,True,0.532
+robot_lab,늦은 명령,12,False,True,0.228
+robot_lab,늦은 명령,13,False,True,0.576
+robot_lab,늦은 명령,14,False,True,0.354
+robot_lab,늦은 명령,15,False,True,0.25
+robot_lab,늦은 명령,16,False,True,0.201
+robot_lab,늦은 명령,17,False,True,0.243
+robot_lab,늦은 명령,18,False,True,0.328
+robot_lab,늦은 명령,19,False,True,0.212
+robot_lab,늦은 명령,20,False,True,0.206
+robot_lab,늦은 명령,21,False,True,0.19
+robot_lab,늦은 명령,22,False,True,0.502
+robot_lab,늦은 명령,23,False,True,0.684
+robot_lab,늦은 명령,24,False,True,0.057
+robot_lab,늦은 명령,25,False,True,0.65
+robot_lab,늦은 명령,26,False,True,0.389
+robot_lab,늦은 명령,27,False,True,0.06
+robot_lab,늦은 명령,28,False,True,0.11
+robot_lab,늦은 명령,29,False,True,0.045
+robot_lab,늦은 명령,30,False,True,0.229
+robot_lab,늦은 명령,31,False,True,0.48
+robot_lab,늦은 명령,32,False,True,1.255
+robot_lab,늦은 명령,33,False,True,0.219
+robot_lab,늦은 명령,34,False,True,0.045
+robot_lab,늦은 명령,35,False,True,0.373
+robot_lab,늦은 명령,36,False,True,0.067
+robot_lab,늦은 명령,37,False,True,0.324
+robot_lab,늦은 명령,38,False,True,0.099
+robot_lab,늦은 명령,39,False,True,0.703
+robot_lab,빠르게,0,True,False,0.892
+robot_lab,빠르게,1,True,False,0.822
+robot_lab,빠르게,2,True,False,0.825
+robot_lab,빠르게,3,True,False,0.837
+robot_lab,빠르게,4,True,False,0.826
+robot_lab,빠르게,5,True,False,0.867
+robot_lab,빠르게,6,True,False,0.836
+robot_lab,빠르게,7,True,False,0.858
+robot_lab,빠르게,8,True,False,0.845
+robot_lab,빠르게,9,True,False,0.86
+robot_lab,빠르게,10,True,False,0.887
+robot_lab,빠르게,11,True,False,0.853
+robot_lab,빠르게,12,True,False,0.839
+robot_lab,빠르게,13,True,False,0.86
+robot_lab,빠르게,14,True,False,0.833
+robot_lab,빠르게,15,True,False,0.869
+robot_lab,빠르게,16,True,False,0.883
+robot_lab,빠르게,17,True,False,0.83
+robot_lab,빠르게,18,True,False,0.886
+robot_lab,빠르게,19,True,False,0.868
+robot_lab,빠르게,20,True,False,0.879
+robot_lab,빠르게,21,True,False,0.806
+robot_lab,빠르게,22,True,False,0.852
+robot_lab,빠르게,23,True,False,0.841
+robot_lab,빠르게,24,True,False,0.843
+robot_lab,빠르게,25,True,False,0.84
+robot_lab,빠르게,26,True,False,0.876
+robot_lab,빠르게,27,True,False,0.857
+robot_lab,빠르게,28,True,False,0.84
+robot_lab,빠르게,29,True,False,0.832
+robot_lab,빠르게,30,True,False,0.846
+robot_lab,빠르게,31,True,False,0.845
+robot_lab,빠르게,32,True,False,0.85
+robot_lab,빠르게,33,True,False,0.814
+robot_lab,빠르게,34,True,False,0.827
+robot_lab,빠르게,35,True,False,0.838
+robot_lab,빠르게,36,True,False,0.85
+robot_lab,빠르게,37,True,False,0.843
+robot_lab,빠르게,38,True,False,0.843
+robot_lab,빠르게,39,True,False,0.813
+himloco,보통,0,True,False,0.824
+himloco,보통,1,True,False,0.846
+himloco,보통,2,True,False,0.831
+himloco,보통,3,True,False,0.802
+himloco,보통,4,True,False,0.836
+himloco,보통,5,True,False,0.84
+himloco,보통,6,True,False,0.826
+himloco,보통,7,True,False,0.868
+himloco,보통,8,True,False,0.832
+himloco,보통,9,True,False,0.853
+himloco,보통,10,True,False,0.837
+himloco,보통,11,True,False,0.842
+himloco,보통,12,True,False,0.846
+himloco,보통,13,True,False,0.818
+himloco,보통,14,True,False,0.831
+himloco,보통,15,True,False,0.826
+himloco,보통,16,True,False,0.857
+himloco,보통,17,True,False,0.819
+himloco,보통,18,True,False,0.838
+himloco,보통,19,True,False,0.817
+himloco,보통,20,True,False,0.855
+himloco,보통,21,True,False,0.805
+himloco,보통,22,True,False,0.831
+himloco,보통,23,True,False,0.823
+himloco,보통,24,True,False,0.852
+himloco,보통,25,True,False,0.821
+himloco,보통,26,True,False,0.816
+himloco,보통,27,True,False,0.832
+himloco,보통,28,True,False,0.815
+himloco,보통,29,True,False,0.827
+himloco,보통,30,True,False,0.841
+himloco,보통,31,True,False,0.826
+himloco,보통,32,True,False,0.832
+himloco,보통,33,True,False,0.826
+himloco,보통,34,True,False,0.828
+himloco,보통,35,True,False,0.837
+himloco,보통,36,True,False,0.828
+himloco,보통,37,True,False,0.827
+himloco,보통,38,True,False,0.83
+himloco,보통,39,True,False,0.852
+himloco,미끄럼,0,True,False,0.837
+himloco,미끄럼,1,True,False,0.795
+himloco,미끄럼,2,True,False,0.808
+himloco,미끄럼,3,True,False,0.796
+himloco,미끄럼,4,True,False,0.797
+himloco,미끄럼,5,True,False,0.848
+himloco,미끄럼,6,True,False,0.835
+himloco,미끄럼,7,True,False,0.851
+himloco,미끄럼,8,True,False,0.785
+himloco,미끄럼,9,True,False,0.866
+himloco,미끄럼,10,True,False,0.844
+himloco,미끄럼,11,True,False,0.825
+himloco,미끄럼,12,True,False,0.838
+himloco,미끄럼,13,True,False,0.805
+himloco,미끄럼,14,True,False,0.795
+himloco,미끄럼,15,True,False,0.837
+himloco,미끄럼,16,True,False,0.876
+himloco,미끄럼,17,True,False,0.804
+himloco,미끄럼,18,True,False,0.832
+himloco,미끄럼,19,True,False,0.8
+himloco,미끄럼,20,True,False,0.861
+himloco,미끄럼,21,True,False,0.771
+himloco,미끄럼,22,True,False,0.822
+himloco,미끄럼,23,True,False,0.817
+himloco,미끄럼,24,True,False,0.835
+himloco,미끄럼,25,True,False,0.812
+himloco,미끄럼,26,True,False,0.814
+himloco,미끄럼,27,True,False,0.823
+himloco,미끄럼,28,True,False,0.81
+himloco,미끄럼,29,True,False,0.775
+himloco,미끄럼,30,True,False,0.841
+himloco,미끄럼,31,True,False,0.834
+himloco,미끄럼,32,True,False,0.816
+himloco,미끄럼,33,True,False,0.786
+himloco,미끄럼,34,True,False,0.788
+himloco,미끄럼,35,True,False,0.805
+himloco,미끄럼,36,True,False,0.813
+himloco,미끄럼,37,True,False,0.786
+himloco,미끄럼,38,True,False,0.822
+himloco,미끄럼,39,True,False,0.821
+himloco,세게 밀기,0,True,False,0.838
+himloco,세게 밀기,1,True,False,0.84
+himloco,세게 밀기,2,True,False,0.842
+himloco,세게 밀기,3,True,False,0.803
+himloco,세게 밀기,4,True,False,0.842
+himloco,세게 밀기,5,True,False,0.845
+himloco,세게 밀기,6,True,False,0.836
+himloco,세게 밀기,7,True,False,0.874
+himloco,세게 밀기,8,True,False,0.827
+himloco,세게 밀기,9,True,False,0.872
+himloco,세게 밀기,10,True,False,0.838
+himloco,세게 밀기,11,True,False,0.847
+himloco,세게 밀기,12,True,False,0.836
+himloco,세게 밀기,13,True,False,0.824
+himloco,세게 밀기,14,True,False,0.807
+himloco,세게 밀기,15,True,False,0.842
+himloco,세게 밀기,16,True,False,0.881
+himloco,세게 밀기,17,True,False,0.813
+himloco,세게 밀기,18,True,False,0.844
+himloco,세게 밀기,19,True,False,0.804
+himloco,세게 밀기,20,True,False,0.863
+himloco,세게 밀기,21,True,False,0.809
+himloco,세게 밀기,22,True,False,0.821
+himloco,세게 밀기,23,True,False,0.791
+himloco,세게 밀기,24,True,False,0.85
+himloco,세게 밀기,25,True,False,0.83
+himloco,세게 밀기,26,True,False,0.808
+himloco,세게 밀기,27,True,False,0.836
+himloco,세게 밀기,28,True,False,0.807
+himloco,세게 밀기,29,True,False,0.821
+himloco,세게 밀기,30,True,False,0.843
+himloco,세게 밀기,31,True,False,0.824
+himloco,세게 밀기,32,True,False,0.831
+himloco,세게 밀기,33,True,False,0.835
+himloco,세게 밀기,34,True,False,0.816
+himloco,세게 밀기,35,True,False,0.837
+himloco,세게 밀기,36,True,False,0.84
+himloco,세게 밀기,37,True,False,0.819
+himloco,세게 밀기,38,True,False,0.847
+himloco,세게 밀기,39,True,False,0.859
+himloco,무거운 짐,0,True,False,0.826
+himloco,무거운 짐,1,True,False,0.841
+himloco,무거운 짐,2,True,False,0.84
+himloco,무거운 짐,3,True,False,0.8
+himloco,무거운 짐,4,True,False,0.834
+himloco,무거운 짐,5,True,False,0.839
+himloco,무거운 짐,6,True,False,0.835
+himloco,무거운 짐,7,True,False,0.858
+himloco,무거운 짐,8,True,False,0.823
+himloco,무거운 짐,9,True,False,0.851
+himloco,무거운 짐,10,True,False,0.831
+himloco,무거운 짐,11,True,False,0.839
+himloco,무거운 짐,12,True,False,0.847
+himloco,무거운 짐,13,True,False,0.818
+himloco,무거운 짐,14,True,False,0.837
+himloco,무거운 짐,15,True,False,0.836
+himloco,무거운 짐,16,True,False,0.853
+himloco,무거운 짐,17,True,False,0.819
+himloco,무거운 짐,18,True,False,0.838
+himloco,무거운 짐,19,True,False,0.828
+himloco,무거운 짐,20,True,False,0.853
+himloco,무거운 짐,21,True,False,0.797
+himloco,무거운 짐,22,True,False,0.829
+himloco,무거운 짐,23,True,False,0.819
+himloco,무거운 짐,24,True,False,0.85
+himloco,무거운 짐,25,True,False,0.825
+himloco,무거운 짐,26,True,False,0.817
+himloco,무거운 짐,27,True,False,0.823
+himloco,무거운 짐,28,True,False,0.81
+himloco,무거운 짐,29,True,False,0.828
+himloco,무거운 짐,30,True,False,0.844
+himloco,무거운 짐,31,True,False,0.824
+himloco,무거운 짐,32,True,False,0.846
+himloco,무거운 짐,33,True,False,0.824
+himloco,무거운 짐,34,True,False,0.828
+himloco,무거운 짐,35,True,False,0.833
+himloco,무거운 짐,36,True,False,0.831
+himloco,무거운 짐,37,True,False,0.824
+himloco,무거운 짐,38,True,False,0.831
+himloco,무거운 짐,39,True,False,0.846
+himloco,늦은 명령,0,True,False,0.99
+himloco,늦은 명령,1,True,False,0.972
+himloco,늦은 명령,2,True,False,0.997
+himloco,늦은 명령,3,True,False,0.944
+himloco,늦은 명령,4,True,False,0.99
+himloco,늦은 명령,5,True,False,1.021
+himloco,늦은 명령,6,True,False,1.018
+himloco,늦은 명령,7,True,False,0.99
+himloco,늦은 명령,8,True,False,0.967
+himloco,늦은 명령,9,True,False,1.007
+himloco,늦은 명령,10,True,False,0.995
+himloco,늦은 명령,11,True,False,1.025
+himloco,늦은 명령,12,True,False,0.978
+himloco,늦은 명령,13,True,False,0.983
+himloco,늦은 명령,14,True,False,1.011
+himloco,늦은 명령,15,True,False,1.012
+himloco,늦은 명령,16,True,False,1.071
+himloco,늦은 명령,17,True,False,0.99
+himloco,늦은 명령,18,True,False,1.012
+himloco,늦은 명령,19,True,False,1.052
+himloco,늦은 명령,20,True,False,0.974
+himloco,늦은 명령,21,True,False,0.944
+himloco,늦은 명령,22,True,False,1.047
+himloco,늦은 명령,23,True,False,1.01
+himloco,늦은 명령,24,True,False,1.001
+himloco,늦은 명령,25,True,False,1.004
+himloco,늦은 명령,26,True,False,1.021
+himloco,늦은 명령,27,True,False,0.942
+himloco,늦은 명령,28,True,False,0.942
+himloco,늦은 명령,29,True,False,0.996
+himloco,늦은 명령,30,True,False,1.033
+himloco,늦은 명령,31,True,False,0.967
+himloco,늦은 명령,32,True,False,1.009
+himloco,늦은 명령,33,True,False,0.963
+himloco,늦은 명령,34,True,False,0.96
+himloco,늦은 명령,35,True,False,1.002
+himloco,늦은 명령,36,True,False,0.987
+himloco,늦은 명령,37,True,False,0.977
+himloco,늦은 명령,38,True,False,1.006
+himloco,늦은 명령,39,True,False,1.008
+himloco,빠르게,0,True,False,0.871
+himloco,빠르게,1,True,False,0.873
+himloco,빠르게,2,True,False,0.866
+himloco,빠르게,3,True,False,0.854
+himloco,빠르게,4,True,False,0.883
+himloco,빠르게,5,True,False,0.888
+himloco,빠르게,6,True,False,0.882
+himloco,빠르게,7,True,False,0.88
+himloco,빠르게,8,True,False,0.869
+himloco,빠르게,9,True,False,0.887
+himloco,빠르게,10,True,False,0.882
+himloco,빠르게,11,True,False,0.869
+himloco,빠르게,12,True,False,0.879
+himloco,빠르게,13,True,False,0.862
+himloco,빠르게,14,True,False,0.876
+himloco,빠르게,15,True,False,0.883
+himloco,빠르게,16,True,False,0.899
+himloco,빠르게,17,True,False,0.868
+himloco,빠르게,18,True,False,0.874
+himloco,빠르게,19,True,False,0.878
+himloco,빠르게,20,True,False,0.88
+himloco,빠르게,21,True,False,0.855
+himloco,빠르게,22,True,False,0.882
+himloco,빠르게,23,True,False,0.863
+himloco,빠르게,24,True,False,0.882
+himloco,빠르게,25,True,False,0.861
+himloco,빠르게,26,True,False,0.873
+himloco,빠르게,27,True,False,0.864
+himloco,빠르게,28,True,False,0.874
+himloco,빠르게,29,True,False,0.856
+himloco,빠르게,30,True,False,0.885
+himloco,빠르게,31,True,False,0.876
+himloco,빠르게,32,True,False,0.874
+himloco,빠르게,33,True,False,0.866
+himloco,빠르게,34,True,False,0.873
+himloco,빠르게,35,True,False,0.874
+himloco,빠르게,36,True,False,0.86
+himloco,빠르게,37,True,False,0.871
+himloco,빠르게,38,True,False,0.883
+himloco,빠르게,39,True,False,0.873
